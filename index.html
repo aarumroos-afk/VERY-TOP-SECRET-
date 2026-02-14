@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TOP SECRET</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+background:black;
+color:#00ff9d;
+font-family:Courier New, monospace;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+margin:0;
+}
+
+.box{max-width:700px;padding:40px;}
+
+input{
+background:black;
+border:2px solid #00ff9d;
+color:#00ff9d;
+padding:10px;
+font-size:18px;
+}
+
+button{
+margin-top:15px;
+background:#00ff9d;
+color:black;
+border:none;
+padding:10px 20px;
+font-size:18px;
+}
+
+#message{display:none;white-space:pre-line;}
+</style>
+</head>
+
+<body>
+
+<div class="box" id="login">
+<h1>TOP SECRET</h1>
+<p>ENTER PASSWORD</p>
+<input id="pass" type="password">
+<br>
+<button onclick="enter()">ACCESS</button>
+</div>
+
+<div class="box" id="message">
+Hello my pretty girl. It’s officially the big 18th now. You are truly a grandma unc now and can technically adopt me. I don’t know where we’ll be at this point in time but I just want you to know how much you have truly changed my life. Everyday I look back and regret not knowing how amazing you were sooner. We had been together in school since elementary and I was blind to how awesome you are. I wish I had approached you sooner looking back. Being with you makes my world feel brighter, you have this natural light that is surreal. When I’m with you I feel like a kid again. Just a little boy playing with his Lego’s or watching octonauts all over again. No matter what stage of our relationship we are in at this point, I want you to know that I love you. Not in the I love you way, but the I love you love you kinda way. You are the first thing I think about when I walk up and the last thing I think about when I go to bed. I’ve told this to a few close friends of mine, but I have been dating you with the intent to marry you. Ever since we started talking and when our lips touched that first time by the fire, I knew I wanted to spend the rest of my life with you. There’s something about you that I have never felt with anyone before that draws me closer. Just remember, no matter the trial or potential argument I will always love you and want you to achieve those goals you are so passionate for. Now that you are older I hope you will understand the meaning behind this message and together we can take on the world. Kate Poulsen I love you to the moon and back.
+</div>
+
+<script>
+function enter(){
+if(document.getElementById("pass").value==="Your Funny"){
+document.getElementById("login").style.display="none";
+document.getElementById("message").style.display="block";
+}else{
+alert("ACCESS DENIED");
+}
+}
+</script>
+
+</body>
+</html>
